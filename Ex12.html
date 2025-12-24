@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <script>
+            var name = prompt("Enter your name:");
+            alert("Student: " + name);
+
+            var AverageScore;
+            var scoresFunc = function() {
+                var scoreArray = [];
+                for(var i=0; i < 3; i++) {
+                    var score = prompt("Enter your score " + (i+1) + ": ");
+                    scoreArray.push(score);
+                }
+                console.log(name + ": " + score);
+
+                AverageScore = (scoreArray[0] + scoreArray[1] + scoreArray[2]) / 3;
+                console.log("Average score: " + AverageScore);
+            };
+
+            scoresFunc();
+
+            var result;
+            if(AverageScore < 50) {
+                result = "Fail";
+            } else {
+                result = "Pass";
+            }
+
+            alert("Result: " + result);
+
+            
+        </script>
+    </body>
+</html>

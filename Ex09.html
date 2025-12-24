@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <script>
+            var getInit = (fullname) => {
+                var names = fullname.split( " ");
+                var initials = names[0][0].toUpperCase() + "." + names[1][0].toUpperCase();
+                return initials;
+            };
+
+            console.log(getInit("Seak Leng" + "<br>"));
+            console.log(getInit("John Doe"));
+            console.log(getInit("Kim Ter"));
+        </script>
+    </body>
+</html>

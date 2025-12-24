@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <script>
+            var sumNumbers = function(...numbers) {
+            var sum = 0;
+            for(var i = 0; i < numbers.length; i++) {
+                sum += numbers[i];
+            }
+            return sum;
+            };
+
+            console.log(sumNumbers(1, 2, -5) + "<br>");
+            console.log(sumNumbers(5, 10, 15, 20));
+        </script>
+    </body>
+</html>

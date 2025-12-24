@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <script>
+            var AverageScore = function(scores) {
+                var total = 0;
+                for (var i = 0; i < scores.length; i++) {
+                    total += scores[i];
+                }
+                return total / scores.length;
+            }
+            console.log(AverageScore([1, 2, 3, 4, 5]));
+        </script>
+    </body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <script>
+            var getPositiveNumbers = (numbers) => {
+                var positive = [];
+                for(var i = 0; i < numbers.length; i++){
+                    if(numbers[i] > 0){
+                        positive.push(numbers[i]);
+                    }
+                }
+                return positive;
+            };
+            console.log(getPositiveNumbers([-3, 5, 10, -2, 0, 8]));
+        </script>
+    </body>
+</html>
